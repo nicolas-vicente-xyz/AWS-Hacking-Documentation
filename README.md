@@ -20,6 +20,7 @@ Personal documentation and writeups for AWS security labs and authorized cloud a
 * **IAM PutRolePolicy PrivEsc (Cybr Labs)** — [View Writeup](./writeups/IAM-PutRolePolicy-PrivEsc.md)
 * **IAM AttachRolePolicy PrivEsc (Cybr Labs)** — [View Writeup](./writeups/IAM-AttachRolePolicy-PrivEsc.md)
 * **S3 Data Exfiltration via EC2 IMDSv1 (Cybr Labs)** — [View Writeup](./writeups/S3-Data-Exfiltration-via-EC2-IMDSv1.md)
+* **S3 Ransomware through batch file deletion with Stratus Red Team (Cybr Labs)** — [View Writeup](./writeups/S3-Ransomware-through-batch-file-deletion-with-Stratus-Red-Team.md)
 <!-- * **Loot Public EBS Snapshots (Pwned Labs)** — [View Writeup](./writeups/Loot-Public-EBS-Snapshots.md) -->
 
 ---
