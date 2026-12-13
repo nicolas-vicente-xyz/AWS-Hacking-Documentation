@@ -377,7 +377,7 @@ With the IAM role permissions stored in an AWS profile, I went ahead and ran the
 }
 ```
 
-To understand how the Lambda function worked I ran the command below which contained the URL to download the source code of the function **Vulnerable-lambda-sqli-privesc-secret**. Clicking on the URL link it automatically downloaded the source code as a ZIP file, which I unzipped with the `unzip` command. This showed me the Lambda function only used one file to operate, which was `app.py`. 
+To understand how the Lambda function worked I ran the command below which contained the URL to download the source code of the function **Vulnerable-lambda-sqli-privesc-secret**. Clicking on the URL link it automatically downloaded the source code as a ZIP file, which I unzipped with the `unzip` command. This showed me the Lambda function only used one file to operate, which was `main.py`. 
 
 ```bash
 └─$ aws lambda get-function --function-name Vulnerable-lambda-sqli-privesc-secret --profile invoker
